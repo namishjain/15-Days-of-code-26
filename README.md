@@ -655,3 +655,25 @@ Problem 2: [Solution](https://www.codechef.com/viewsolution/1298182063)
 Problem 3: [Solution](https://www.codechef.com/viewsolution/1298259018)
 
 Problem 4: [Solution](https://www.codechef.com/viewsolution/1298279748)
+
+# Phase 3
+
+Vision CSE Website Github Repo: https://github.com/FluxHarsh/vision-cse 
+
+## Day 1
+
+Initialized the workspace and made The form for the recruitment page
+
+Gave Codeforces Educational Round 197 (Div 2):
+
+Solved 2 Questions
+
+## Day 2
+
+Refurnished the recruitment form
+
+Missed the contest
+
+
+
+
