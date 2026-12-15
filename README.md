@@ -668,6 +668,10 @@ Gave Codeforces Educational Round 197 (Div 2):
 
 Solved 2 Questions
 
+Problem A: [Stickey_Key](https://codeforces.com/contest/2293/submission/402129796)
+
+Problem B: [Divisibility_And_Xor](https://codeforces.com/contest/2293/submission/402167798)
+
 ## Day 2
 
 Refurnished the recruitment form
