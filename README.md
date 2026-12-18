@@ -684,7 +684,13 @@ More updates in the form
 
 Gave CodeChef Starters 269 (Div 4) solved 4 questions: [Starters_269](https://www.codechef.com/START269D)
 
+## Day 4
 
+Completed the api routes and admin dashboard
+
+## Day 5
+
+Redesign the admin dashboard
 
 
 
